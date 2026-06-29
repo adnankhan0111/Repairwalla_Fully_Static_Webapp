@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Our Team - Technician Application Form Repairwalla</title>
+    <meta name="description" content="Repairwalla Contact Form"/>
+    <meta name="keywords" content="Repairwalla, Repairwalla Services, RepairWalla Contact"/>
+    <link rel="icon" type="image/x-icon" href="images/logo.jpg">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 0;
+        }
+        .form-container {
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 20px;
+            background: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #333333;
+        }
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 10px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0 20px;
+            border: 1px solid #cccccc;
+            border-radius: 5px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #28a745;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+    </style>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-937FDHH75R"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-937FDHH75R');
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17439449809">
+</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-17439449809');
+</script>
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CC823S0RWC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-CC823S0RWC');
+</script>
+</head>
+<body>
+    <div class="form-container">
+        <h1>Join Our Team</h1>
+        <form id="technician-form" method="post" action="">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required placeholder="Enter your full name">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required placeholder="Enter your email address">
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" required placeholder="Enter your phone number">
+
+            <label for="city">City</label>
+            <select id="city" name="city" required>
+                <option value="" disabled selected>Select your city</option>
+                <option value="mumbai">Mumbai</option>
+                <option value="delhi">Delhi</option>
+                <option value="bangalore">Bangalore</option>
+                <option value="hyderabad">Hyderabad</option>
+                <option value="lucknow">Lucknow</option>
+                <option value="chennai">Chennai</option>
+                <option value="pune">Pune</option>
+                <option value="kolkata">Kolkata</option>
+                <option value="goa">Goa</option>
+                <option value="other">Other</option>
+            </select>
+
+            <label for="experience">Experience (in years)</label>
+            <input type="number" id="experience" name="experience" required placeholder="Enter your years of experience">
+
+            <label for="skills">Skills/Expertise</label>
+            <textarea id="skills" name="skills" rows="4" required placeholder="List your skills, e.g., AC repair, fridge repair, washing machine repair, etc."></textarea>
+
+           
+
+            <button type="submit" value="submit" id="submit" onclick="msg()">Submit Application</button>
+        </form>
+    </div>
+<script src="googlesheet.js"></script>
+   <script>
+    function msg(){
+        alert("Your application has been submitted successfully. We will get back to you soon!");
+    }
+   </script>
+</body>
+</html>
